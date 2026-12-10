@@ -1,0 +1,14 @@
+
+DATA CLEANING AND PREPROCESSING REPORT
+
+Dataset: Mall Customer Segmentation Data
+
+1. Checked missing values.
+2. Checked and removed duplicate records.
+3. Standardized Gender text values.
+4. Renamed column headers.
+5. Checked and corrected data types.
+6. Verified the final dataset.
+
+Output: Cleaned_Mall_Customers.csv
+Tool Used: Python, Pandas and Google Colab.
